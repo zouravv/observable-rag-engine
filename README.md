@@ -1,8 +1,5 @@
-# Production-Grade RAG Pipeline
+# observable-RAG-engine
 
-[![CI](https://github.com/Ashok007-cmd/production-grade-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Ashok007-cmd/production-grade-rag/actions/workflows/ci.yml)
-[![Evaluate](https://github.com/Ashok007-cmd/production-grade-rag/actions/workflows/evaluate.yml/badge.svg)](https://github.com/Ashok007-cmd/production-grade-rag/actions/workflows/evaluate.yml)
-[![Docker](https://github.com/Ashok007-cmd/production-grade-rag/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/Ashok007-cmd/production-grade-rag/actions/workflows/docker-publish.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![Tests](https://img.shields.io/badge/tests-124%20passing-brightgreen.svg)](#testing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -281,12 +278,7 @@ docker run -p 8000:8000 \
   -e RAG_LLM_PROVIDER=openai \
   -v $(pwd)/data:/app/data \
   production-rag:latest
-```
 
-The image is published to GitHub Container Registry on every tagged release:
-
-```bash
-docker pull ghcr.io/ashok007-cmd/production-rag:latest
 ```
 
 ---
